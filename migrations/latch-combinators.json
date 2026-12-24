@@ -1,0 +1,25 @@
+{
+  "entity": [
+    ["canus-latch", "latch-combinator"],
+    ["canus-latch-trigger-combinator", "latch-combinator-trigger-combinator"],
+    ["canus-latch-reset-combinator", "latch-combinator-reset-combinator"],
+    ["canus-latch-core-combinator", "latch-combinator-core-combinator"],
+    ["canus-latch-output-combinator", "latch-combinator-output-combinator"],
+    ["canus-latch-outputs-combinator", "latch-combinator-outputs-combinator"],
+    ["canus-latch-trigger-lamp", "latch-combinator-trigger-lamp"],
+    ["canus-latch-reset-lamp", "latch-combinator-reset-lamp"]
+  ],
+  "item": [
+    ["canus-latch", "latch-combinator"]
+  ],
+  "recipe": [
+    ["canus-latch", "latch-combinator"]
+  ],
+  "technology": [
+    ["canus-latch", "latch-combinator"]
+  ],
+  "virtual-signal": [
+    ["canus-latch-set", "latch-combinator-set"],
+    ["canus-latch-reset", "latch-combinator-reset"]
+  ]
+}
